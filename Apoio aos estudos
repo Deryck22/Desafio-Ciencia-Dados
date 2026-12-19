@@ -1,0 +1,144 @@
+REFERÊNCIAS
+=====================================================================================
+
+Objetivo
+--------
+Trago aqui referências de estudo (vídeos diretos, documentações oficiais
+e buscas temáticas complementares) que me ajudaram na elaboração do projetos, repositório Desafio-Ciencia-Dados (Deryck22):
+https://github.com/Deryck22/Desafio-Ciencia-Dados/tree/main
+
+Nota de transparência
+---------------------
+As referências abaixo são materiais de apoio para estudo. A implementação do projeto,
+as decisões técnicas, os testes, os ajustes e a integração dos módulos foram realizados com base
+no contexto do desenvolvimento do desafio.
+
+1. CONFIGURAÇÃO, AMBIENTE E MODULARIZAÇÃO
+-----------------------------------------
+- Curso Python #08 — Utilizando Módulos (Curso em Vídeo):
+  https://www.youtube.com/watch?v=oOUyhGNib2Q
+- Curso Python #22 — Módulos e Pacotes (Curso em Vídeo):
+  https://www.youtube.com/watch?v=s3r8_Aug4y8
+- Documentação Oficial Python (PT-BR):
+  https://docs.python.org/pt-br/3/
+- Ambientes virtuais (venv) — Documentação Oficial:
+  https://docs.python.org/pt-br/3/library/venv.html
+- Pathlib e manipulação de caminhos e arquivos:
+  https://docs.python.org/pt-br/3/library/pathlib.html
+- Busca temática — Estrutura de pastas e modularização em Python:
+  https://www.youtube.com/results?search_query=organizar+projeto+python+estrutura+pastas+modularizacao
+
+2. CARREGAMENTO E LEITURA DE DADOS (src/dados/carregamento.py)
+--------------------------------------------------------------
+- Tudo de Pandas para Python (Hashtag Programação):
+  https://www.youtube.com/watch?v=TMfMkgLkeBQ
+- Te ensino TUDO sobre Pandas para análise de dados com Python (Asimov Academy):
+  https://www.youtube.com/watch?v=1JpYOqvDJNU
+- Documentação Oficial Pandas:
+  https://pandas.pydata.org/docs/
+- Pandas — Guia de introdução:
+  https://pandas.pydata.org/docs/getting_started/intro_tutorials/
+
+3. VALIDAÇÃO, INSPEÇÃO E QUALIDADE DOS DADOS (src/dados/validacao.py)
+---------------------------------------------------------------------
+- Pandas — Inspeção de objetos, tipos e colunas:
+  https://pandas.pydata.org/docs/user_guide/basics.html
+- Pandas — Tratamento de valores ausentes:
+  https://pandas.pydata.org/docs/user_guide/missing_data.html
+- Busca temática — Inspeção e validação de qualidade de dados com Pandas:
+  https://www.youtube.com/results?search_query=pandas+info+columns+dtypes+shape+portugues
+
+4. LIMPEZA, TRATAMENTO E TRANSFORMAÇÃO (src/dados/tratamento.py)
+----------------------------------------------------------------
+- Pandas — Operações com strings e texto:
+  https://pandas.pydata.org/docs/user_guide/text.html
+- Pandas — Agrupamento e transformação (groupby/apply):
+  https://pandas.pydata.org/docs/user_guide/groupby.html
+- Expressões Regulares (Regex) — Documentação Oficial Python:
+  https://docs.python.org/pt-br/3/library/re.html
+- Busca temática — Limpeza de dados (nulos, duplicados e datas) com Pandas:
+  https://www.youtube.com/results?search_query=limpeza+tratamento+dados+pandas+valores+nulos+duplicados+portugues
+
+5. ANÁLISE EXPLORATÓRIA E VISUALIZAÇÃO (src/analise/exploratoria.py)
+--------------------------------------------------------------------
+- Pandas — Visualização de dados:
+  https://pandas.pydata.org/docs/user_guide/visualization.html
+- Matplotlib — Documentação Oficial:
+  https://matplotlib.org/stable/
+- Seaborn — Documentação Oficial:
+  https://seaborn.org/
+- Busca temática — Análise Exploratória em Python (Hashtag Treinamentos):
+  https://www.youtube.com/results?search_query=An%C3%A1lise+Explorat%C3%B3ria+em+Python+Hashtag+Treinamentos
+
+6. INVESTIGAÇÃO, SCRAPING E LIMPEZA DE TEXTO (src/nlp/investigacao.py)
+----------------------------------------------------------------------
+- Beautiful Soup — Documentação Oficial:
+  https://www.crummy.com/software/BeautifulSoup/bs4/doc/
+- Requests — Documentação Oficial:
+  https://requests.readthedocs.io/en/latest/
+- Busca temática — BeautifulSoup e extração de HTML em Python:
+  https://www.youtube.com/results?search_query=beautifulsoup+python+web+scraping+portugues
+- Busca temática — Expressões regulares (Regex) em Python:
+  https://www.youtube.com/results?search_query=expressoes+regulares+regex+python+portugues
+
+7. FUNDAMENTOS DE NLP/PLN E PRÉ-PROCESSAMENTO (src/nlp/)
+--------------------------------------------------------
+- NLTK — Documentação Oficial:
+  https://www.nltk.org/
+- spaCy — Documentação Oficial:
+  https://spacy.io/usage
+- Busca temática — Pré-processamento de texto (tokenização e stopwords):
+  https://www.youtube.com/results?search_query=pre+processamento+texto+python+tokenizacao+stopwords+portugues
+
+8. TF-IDF, EMBEDDINGS E SIMILARIDADE (src/nlp/tfidf.py, embeddings.py, comparacao.py)
+-------------------------------------------------------------------------------------
+- Scikit-learn — Extração de características de texto:
+  https://scikit-learn.org/stable/modules/feature_extraction.html
+- TfidfVectorizer — Referência da API:
+  https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html
+- Similaridade de Cosseno — Referência da API:
+  https://scikit-learn.org/stable/modules/generated/sklearn.metrics.pairwise.cosine_similarity.html
+- Sentence Transformers — Documentação Oficial:
+  https://www.sbert.net/
+- Sentence Transformers — Similaridade semântica de sentenças:
+  https://www.sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html
+- Busca temática — TF-IDF vs Embeddings e busca semântica:
+  https://www.youtube.com/results?search_query=TFIDF+versus+embeddings+similaridade+semantica
+
+9. BUSCA DE SEMELHANTES, CANDIDATOS E AUDITORIA (src/nlp/busca.py, src/analise/)
+--------------------------------------------------------------------------------
+- Busca temática — Nearest Neighbors e busca vetorial em Python:
+  https://www.youtube.com/results?search_query=nearest+neighbors+busca+similaridade+vetores+python
+- Busca temática — Filtragem, ordenação e thresholds (limiares):
+  https://www.youtube.com/results?search_query=machine+learning+threshold+limiar+classificacao+portugues
+- Busca temática — Human-in-the-loop (avaliação humana em IA):
+  https://www.youtube.com/results?search_query=human+in+the+loop+machine+learning+avaliacao+humana
+
+10. INDICADORES E EXPORTAÇÃO DE RELATÓRIOS (src/analise/indicadores.py)
+-----------------------------------------------------------------------
+- Pandas — IO tools (CSV, Excel e outros formatos):
+  https://pandas.pydata.org/docs/user_guide/io.html
+- OpenPyXL — Documentação Oficial:
+  https://openpyxl.readthedocs.io/en/stable/
+- Busca temática — Relatórios Excel com Pandas e OpenPyXL:
+  https://www.youtube.com/results?search_query=python+pandas+openpyxl+gerar+relatorios+excel+portugues
+
+11. TESTES, CLASSIFICAÇÃO E VALIDAÇÃO
+-------------------------------------
+- Scikit-learn — Métricas de classificação e avaliação:
+  https://scikit-learn.org/stable/modules/model_evaluation.html
+- Pytest — Documentação Oficial:
+  https://docs.pytest.org/
+- Busca temática — Testes unitários com Pytest em Python:
+  https://www.youtube.com/results?search_query=pytest+testes+unitarios+python+portugues
+
+12. GIT, GITHUB E DOCUMENTAÇÃO DO PROJETO
+-----------------------------------------
+- Git — Documentação Oficial:
+  https://git-scm.com/doc
+- GitHub Docs — Repositórios:
+  https://docs.github.com/pt/repositories
+- Busca temática — Como criar um bom README para projetos no GitHub:
+  https://www.youtube.com/results?search_query=como+criar+README+github+projeto+python
+- Busca temática — requirements.txt e gerenciamento de dependências:
+  https://www.youtube.com/results?search_query=python+requirements+txt+dependencias+projeto
